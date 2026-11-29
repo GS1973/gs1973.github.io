@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T05:35:40Z",
+"generated": "2026-11-29T05:38:48Z",
 "epoch": 670,
 "figures": {
 "circulating_ada": 37579900847,
@@ -17,8 +17,8 @@
 "carry_treasury": 18,
 "window_epochs": 36,
 "drep_activity_epochs": 20,
-"votes": 7259,
-"votes_with_rationale": 3039,
+"votes": 7278,
+"votes_with_rationale": 3049,
 "dreps_never_rationale": 109,
 "dreps_never_rationale_ada": 810759437,
 "thresholds": {
@@ -657,21 +657,6 @@
 "roles": []
 },
 {
-"name": "CardanoLeo",
-"drep_id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
-"hash": "8e6b8e46cd4ba1cff93fe7187c2844c27fe791dcd55af243bbb2b7e3",
-"script": false,
-"voting_power_ada": 802475,
-"share": 0.017,
-"delegators": 31,
-"eligible": 17,
-"voted": 12,
-"rationale": 12,
-"last_vote": "2026-11-04",
-"document": "valid",
-"roles": []
-},
-{
 "name": "Varavas",
 "drep_id": "drep1yte3chru8m7d3gzgpwvmgan0gjfxru9r9cyvrkkcerc0wcg6qfvtc",
 "hash": "f31c5c7c3efcd8a0480b99b4766f449261f0a32e08c1dad8c8f0f761",
@@ -680,9 +665,24 @@
 "share": 0.176,
 "delegators": 283,
 "eligible": 58,
-"voted": 56,
-"rationale": 40,
-"last_vote": "2026-11-18",
+"voted": 58,
+"rationale": 42,
+"last_vote": "2026-11-28",
+"document": "valid",
+"roles": []
+},
+{
+"name": "CardanoLeo",
+"drep_id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
+"hash": "8e6b8e46cd4ba1cff93fe7187c2844c27fe791dcd55af243bbb2b7e3",
+"script": false,
+"voting_power_ada": 802475,
+"share": 0.017,
+"delegators": 32,
+"eligible": 17,
+"voted": 12,
+"rationale": 12,
+"last_vote": "2026-11-04",
 "document": "valid",
 "roles": []
 },
@@ -708,7 +708,7 @@
 "script": false,
 "voting_power_ada": 15300909,
 "share": 0.318,
-"delegators": 188,
+"delegators": 190,
 "eligible": 16,
 "voted": 12,
 "rationale": 11,
@@ -738,7 +738,7 @@
 "script": true,
 "voting_power_ada": 4405400,
 "share": 0.092,
-"delegators": 667,
+"delegators": 664,
 "eligible": 58,
 "voted": 38,
 "rationale": 38,
@@ -918,7 +918,7 @@
 "script": false,
 "voting_power_ada": 85881,
 "share": 0.002,
-"delegators": 9,
+"delegators": 10,
 "eligible": 18,
 "voted": 9,
 "rationale": 9,
@@ -1017,6 +1017,31 @@
 "roles": []
 },
 {
+"name": "BKIND",
+"drep_id": "drep1ytc6867ae0xmkekvmex79r9akyy28eu8nu03jf3xu9fle6c82l4eq",
+"hash": "f1a3ebddcbcdbb66ccde4de28cbdb108a3e7879f1f192626e153fceb",
+"script": false,
+"voting_power_ada": 1828437,
+"share": 0.038,
+"delegators": 15,
+"eligible": 39,
+"voted": 16,
+"rationale": 16,
+"last_vote": "2026-11-28",
+"document": "valid",
+"roles": [
+{
+"kind": "pool",
+"pool_id": "pool1m83drqwlugdt9jn7jkz8hx3pne53acfkd539d9cj8yr92dr4k9y",
+"ticker": "BKIND",
+"name": "Smit Blockchain Operations",
+"document": "valid",
+"relation": "reciprocal",
+"declared_by": "both"
+}
+]
+},
+{
 "name": "araCdon",
 "drep_id": "drep1ytf5mv92z03gkn4rs9dffh9r39l269qz22rthydluyraedghdd3pd",
 "hash": "d34db0aa13e28b4ea3815a94dca3897ead14025286bb91bfe107dcb5",
@@ -1077,31 +1102,6 @@
 "roles": []
 },
 {
-"name": "BKIND",
-"drep_id": "drep1ytc6867ae0xmkekvmex79r9akyy28eu8nu03jf3xu9fle6c82l4eq",
-"hash": "f1a3ebddcbcdbb66ccde4de28cbdb108a3e7879f1f192626e153fceb",
-"script": false,
-"voting_power_ada": 1828437,
-"share": 0.038,
-"delegators": 15,
-"eligible": 39,
-"voted": 14,
-"rationale": 14,
-"last_vote": "2026-11-17",
-"document": "valid",
-"roles": [
-{
-"kind": "pool",
-"pool_id": "pool1m83drqwlugdt9jn7jkz8hx3pne53acfkd539d9cj8yr92dr4k9y",
-"ticker": "BKIND",
-"name": "Smit Blockchain Operations",
-"document": "valid",
-"relation": "reciprocal",
-"declared_by": "both"
-}
-]
-},
-{
 "name": "Viet_Cardano_Community",
 "drep_id": "drep1ygpzpm4q38rfueu2use5te4ylykn4smvs7cxj2ggvktcjkqpxhvf4",
 "hash": "0220eea089c69e678ae43345e6a4f92d3ac36c87b069290865978958",
@@ -1123,7 +1123,7 @@
 "script": false,
 "voting_power_ada": 1819117,
 "share": 0.038,
-"delegators": 34,
+"delegators": 42,
 "eligible": 9,
 "voted": 5,
 "rationale": 3,
@@ -1515,9 +1515,9 @@
 "share": 0.018,
 "delegators": 10,
 "eligible": 52,
-"voted": 12,
+"voted": 13,
 "rationale": 4,
-"last_vote": "2026-09-04",
+"last_vote": "2026-11-28",
 "document": "valid",
 "roles": []
 },
@@ -1530,9 +1530,9 @@
 "share": 0.006,
 "delegators": 22,
 "eligible": 58,
-"voted": 55,
+"voted": 57,
 "rationale": 4,
-"last_vote": "2026-11-23",
+"last_vote": "2026-11-29",
 "document": "valid",
 "roles": []
 },
@@ -1807,6 +1807,21 @@
 "roles": []
 },
 {
+"name": "Ferdz",
+"drep_id": "drep1y2tf4f0ls404aenhhjqmyh4zvklzy8azqmpxseqea2sd4esfc2d5z",
+"hash": "969aa5ff855f5ee677bc81b25ea265be221fa206c2686419eaa0dae6",
+"script": false,
+"voting_power_ada": 53783,
+"share": 0.001,
+"delegators": 23,
+"eligible": 58,
+"voted": 2,
+"rationale": 2,
+"last_vote": "2026-11-28",
+"document": "valid",
+"roles": []
+},
+{
 "name": "BAT Community",
 "drep_id": "drep1y2hwk9gqua527ghfdysfjuzeuh4zcad7nveqzupm84h5adqjv22cu",
 "hash": "aeeb1500e768af22e96920997059e5ea2c75be9b3201703b3d6f4eb4",
@@ -1987,21 +2002,6 @@
 "roles": []
 },
 {
-"name": "Ferdz",
-"drep_id": "drep1y2tf4f0ls404aenhhjqmyh4zvklzy8azqmpxseqea2sd4esfc2d5z",
-"hash": "969aa5ff855f5ee677bc81b25ea265be221fa206c2686419eaa0dae6",
-"script": false,
-"voting_power_ada": 53783,
-"share": 0.001,
-"delegators": 23,
-"eligible": 58,
-"voted": 1,
-"rationale": 1,
-"last_vote": "2026-08-20",
-"document": "valid",
-"roles": []
-},
-{
 "name": "Anonymous",
 "drep_id": "drep1ytm2zedqf54prqf5kfvzq56dgr7s3p4h53w8z428z6l2c8cj8e33y",
 "hash": "f6a165a04d2a118134b25820534d40fd0886b7a45c71554716beac1f",
@@ -2013,6 +2013,21 @@
 "voted": 56,
 "rationale": 0,
 "last_vote": "2026-11-16",
+"document": "valid",
+"roles": []
+},
+{
+"name": "Pavol Korvas",
+"drep_id": "drep1yfyx4tzq6hfu5w20n42ry0uc8tskaen57e2eytzwhzy7vkgqhawwu",
+"hash": "486aac40d5d3ca394f9d54323f983ae16ee674f655922c4eb889e659",
+"script": false,
+"voting_power_ada": 875683,
+"share": 0.018,
+"delegators": 16,
+"eligible": 58,
+"voted": 56,
+"rationale": 0,
+"last_vote": "2026-11-28",
 "document": "valid",
 "roles": []
 },
@@ -2133,21 +2148,6 @@
 "voted": 52,
 "rationale": 0,
 "last_vote": "2026-10-30",
-"document": "valid",
-"roles": []
-},
-{
-"name": "Pavol Korvas",
-"drep_id": "drep1yfyx4tzq6hfu5w20n42ry0uc8tskaen57e2eytzwhzy7vkgqhawwu",
-"hash": "486aac40d5d3ca394f9d54323f983ae16ee674f655922c4eb889e659",
-"script": false,
-"voting_power_ada": 875683,
-"share": 0.018,
-"delegators": 16,
-"eligible": 58,
-"voted": 52,
-"rationale": 0,
-"last_vote": "2026-11-08",
 "document": "valid",
 "roles": []
 },
@@ -2473,7 +2473,7 @@
 "script": false,
 "voting_power_ada": 11723856,
 "share": 0.244,
-"delegators": 188,
+"delegators": 190,
 "eligible": 58,
 "voted": 31,
 "rationale": 0,
