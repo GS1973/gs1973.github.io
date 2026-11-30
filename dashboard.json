@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T05:38:48Z",
+ "generated": "2026-11-30T05:35:45Z",
  "epoch": 670,
  "key": {
   "owners_third": 12,
@@ -1574,7 +1574,7 @@
    "why": ""
   },
   {
-   "name": "Cardano_G",
+   "name": "Blinked9594",
    "drep_id": "drep1yfju2f0hy2q0z9x8lahy7v3v4rqm2z8kmv07juercm5zqhqmnunqa",
    "ada": 206861,
    "cls": "drep",
@@ -9325,7 +9325,7 @@
   "abstain_net_ada": -40454068
  },
  "lookup": {
-  "credentials": 1884713,
+  "credentials": 1884857,
   "shards": 256
  },
  "links": {

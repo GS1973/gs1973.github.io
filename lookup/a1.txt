@@ -3596,7 +3596,7 @@
 7ced68e552 1w -
 7cf2bf04a1 - -
 7cf472c943 4 -
-7cf72179e7 79 -
+7cf72179e7 79 7
 7cf9376f5e - -
 7cfc280a4d 1s -
 7d01e12a8f 17 -
@@ -5064,7 +5064,7 @@ afc6d5c652 6c -
 afcd8e935c 3v -
 afd6c3d037 2p -
 afdf6cdbb2 1w A
-afe7b2f745 k -
+afe7b2f745 k A
 aff4e18ce1 1j -
 aff8e356e5 4b -
 affe5662aa jg -
