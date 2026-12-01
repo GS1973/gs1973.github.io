@@ -19,7 +19,7 @@
 009f84db92 - -
 00a323ea4e - -
 00b0376156 - -
-00b3b1fd4f 6x -
+00b3b1fd4f 6x N
 00b930d123 2z -
 00c4975b00 0 -
 00d28b8912 - -
@@ -1182,7 +1182,7 @@
 2a4b94df5e - -
 2a9399efc6 84 A
 2aa0fc4456 8c A
-2aa3a0b077 7c A
+2aa3a0b077 k7 A
 2ab58fbc83 35 N
 2ab5bcd197 n2 A
 2ab8ee81f0 m -
