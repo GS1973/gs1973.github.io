@@ -6,7 +6,7 @@
 00287a999b e8 -
 002c13ee16 fk -
 002d744cfb no -
-0044816a63 1cu A
+0044816a63 40n A
 004f9c8d2a 3q -
 00514ce314 - -
 0051e1ca13 75 N
@@ -862,7 +862,7 @@
 1f1a704f15 - -
 1f36f86d56 3v -
 1f3e74a32a h A
-1f3efdc27a t -
+1f3efdc27a t A
 1f4267a579 19 N
 1f47dc28af - -
 1f52ffb7aa - -

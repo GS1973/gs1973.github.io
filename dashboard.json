@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T12:30:20Z",
+ "generated": "2026-12-02T05:36:18Z",
  "epoch": 671,
  "key": {
   "owners_third": 11,
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4686157079
+   "ada": 4686317715
   },
   {
    "label": "Always No Confidence",
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 759126944
+   "ada": 758966308
   },
   {
    "label": "Always Abstain",
@@ -1616,6 +1616,13 @@
    "why": ""
   },
   {
+   "name": "ENVY Stake Pool",
+   "drep_id": "drep1ygnwcy4wk6n7v9ksdefnhsy7jmz7q5ra0pvylan2eqfyr7qezgn8r",
+   "ada": 160635,
+   "cls": "drep",
+   "why": ""
+  },
+  {
    "name": "DeepStatecraft",
    "drep_id": "drep1yfr0cur4guksjd6whxe5mltcaksqqhzd85dnq6lfk8ex7qs5mlcye",
    "ada": 159678,
@@ -2254,7 +2261,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 27004,
-      "rank": 228,
+      "rank": 229,
       "cls": "spo"
      }
     ]
@@ -5830,7 +5837,7 @@
      {
       "name": "Meria",
       "ada": 5,
-      "rank": 250,
+      "rank": 251,
       "cls": "spo"
      }
     ]
@@ -6184,7 +6191,7 @@
      {
       "name": "8Ball",
       "ada": 14295,
-      "rank": 231,
+      "rank": 232,
       "cls": "spo"
      }
     ]
@@ -7350,7 +7357,7 @@
      {
       "name": "Blockiy",
       "ada": 51050,
-      "rank": 221,
+      "rank": 222,
       "cls": "spo"
      }
     ]
@@ -7644,7 +7651,7 @@
      {
       "name": "CZBE1",
       "ada": 50609,
-      "rank": 222,
+      "rank": 223,
       "cls": "spo"
      }
     ]
@@ -8159,7 +8166,7 @@
      {
       "name": "Adalion",
       "ada": 123612,
-      "rank": 204,
+      "rank": 205,
       "cls": "spo"
      }
     ]
@@ -8227,7 +8234,7 @@
      {
       "name": "Breizh DRep [BZH]",
       "ada": 102761,
-      "rank": 208,
+      "rank": 209,
       "cls": "spo"
      }
     ]
@@ -8517,7 +8524,7 @@
      {
       "name": "iFly",
       "ada": 151819,
-      "rank": 196,
+      "rank": 197,
       "cls": "spo"
      }
     ]
@@ -8573,7 +8580,7 @@
      {
       "name": "CBROS Pool",
       "ada": 93716,
-      "rank": 212,
+      "rank": 213,
       "cls": "spo"
      }
     ]
@@ -9249,7 +9256,7 @@
   "abstain_net_ada": -36490148
  },
  "lookup": {
-  "credentials": 1884990,
+  "credentials": 1885092,
   "shards": 256
  },
  "links": {

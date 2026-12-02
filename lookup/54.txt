@@ -1376,7 +1376,7 @@
 2e4092d336 12 -
 2e4bca1433 - -
 2e4fb129d2 - -
-2e59484ec1 2t -
+2e59484ec1 2t A
 2e68dcbffd aw -
 2e6d96ad88 4 -
 2e7f1937b4 35 A
@@ -6480,7 +6480,7 @@ dbb42ead70 20 -
 dbbc0be39e 7l -
 dbc15d1910 - -
 dbc455b1fa 42 -
-dbc6e986dd - -
+dbc6e986dd 1s A
 dbc7f4c385 1a -
 dbd1b422d2 70 -
 dbdb6007e2 ir A
