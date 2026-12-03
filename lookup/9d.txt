@@ -3548,7 +3548,7 @@
 7a8777e066 9 -
 7a9031bc46 - -
 7a9b2b7838 4a -
-7a9cdad296 kx -
+7a9cdad296 kx 1g
 7a9d7c2c55 o -
 7ab21798b1 1a A
 7ab5754d40 1y -
@@ -5488,7 +5488,7 @@ bd1b1b2962 61 -
 bd292a6ba0 63 -
 bd29387d55 4a -
 bd31077ca9 2z -
-bd462c2e41 1b -
+bd462c2e41 1b A
 bd71241931 7s -
 bd7c1e28e8 38 A
 bd80ab0d3b dh -
