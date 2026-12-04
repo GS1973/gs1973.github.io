@@ -3061,7 +3061,7 @@
 6ad621489e pp -
 6adac71631 - -
 6add6b7ccb - -
-6af4d2bb61 o A
+6af4d2bb61 1s A
 6afa5effe2 - -
 6b0169d317 8l -
 6b052f7e7d 4b -
@@ -3070,7 +3070,7 @@
 6b14c36b81 7c -
 6b1be6d22b 8c -
 6b1f72cb58 4y -
-6b1f8b7ab0 xs -
+6b1f8b7ab0 - -
 6b220a0d70 1w -
 6b2cbc554c 1x -
 6b2fe704ae - -
@@ -3087,7 +3087,7 @@
 6b9bad6d8a - -
 6bb291b6f9 5w -
 6bc19bd7c2 - -
-6bd16cecfb 2q -
+6bd16cecfb 2q fm
 6be3c23258 - -
 6bf0f9cd6e fy -
 6bf6dfe368 d -

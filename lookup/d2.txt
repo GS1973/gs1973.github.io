@@ -248,7 +248,7 @@
 0929a0f641 1nl -
 092c33d6e2 bz p
 093b9389b2 9v -
-0953d84477 am e
+0953d84477 am A
 09597e6dbc 2f -
 096aa1605a 1k A
 097abf9249 1a -
@@ -2889,7 +2889,7 @@
 64969214c5 f A
 6497a716f8 f -
 64bb139dc7 1q A
-64bb7954fc 6z -
+64bb7954fc 6z A
 64c8da7110 7l -
 64cebfd094 4l -
 64db06e957 3m N
@@ -7128,7 +7128,7 @@ f9665b2d3a 4u -
 f96a40766e 4 -
 f970be2d96 - -
 f981bd7e6e 99 -
-f987637f18 b -
+f987637f18 b 10
 f9908fb2ff 0 -
 f99d5cc9ad be -
 f9a5fe57ff 1a -

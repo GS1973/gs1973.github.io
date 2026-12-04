@@ -1563,7 +1563,7 @@
 36181f9bce z -
 361f22dcd1 fw -
 361fb65bd1 a1 -
-3624cd683b 3b -
+3624cd683b 3b A
 3627923f89 - -
 3636007582 2f -
 364126279d d -
@@ -4640,7 +4640,7 @@ a3084802a7 2f A
 a314f15ecc 1f A
 a3224e4c01 aa -
 a324d80f4a 7d -
-a3340cdd89 6d A
+a3340cdd89 es A
 a349c27e3b - -
 a34b9ca606 cn -
 a35a04f87d k -
@@ -5941,7 +5941,7 @@ d00cdc6e24 9v A
 d012edea23 9x -
 d0234832d8 - -
 d02f957f7f 5l -
-d05b25dc83 5y -
+d05b25dc83 5y A
 d082233061 pd -
 d08676ffe2 - -
 d08dede131 2q -
@@ -6643,7 +6643,7 @@ e84551f5ba 70 A
 e84ef063ad rg A
 e867397a78 41 -
 e868e2c45f 5j -
-e870c954ad 97 -
+e870c954ad - -
 e87542046c - -
 e8763d3b40 17 -
 e87bc2b4c6 1f -

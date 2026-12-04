@@ -39,7 +39,7 @@
 018747d900 11g -
 018a9f404b - -
 018bd6d1a9 h -
-01920fd99a f -
+01920fd99a f A
 01985bad7d - -
 0199fdc15e - -
 01acaf0c20 - -
@@ -306,7 +306,7 @@
 0b9d6e143d 5j -
 0ba129769e xa -
 0ba802a8a4 9x -
-0badb07650 o -
+0badb07650 o A
 0bb33f1820 7s -
 0bb4dca50a 2k -
 0bbadb7a88 3q -
@@ -3216,7 +3216,7 @@
 729ef24725 - -
 72b17e7624 1z A
 72b36f82ca qi -
-72b4695d33 f -
+72b4695d33 f A
 72ba782c0e 66 -
 72c384db7c 1q A
 72cc946606 26 A

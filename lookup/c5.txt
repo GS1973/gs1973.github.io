@@ -1364,6 +1364,7 @@
 3019c2666c 3x -
 301b7ef2fd 1p 7
 3023a97bbc 6n 1d
+302688734b ft A
 302e873f1e 4 -
 30306c330d - -
 303a462868 2p -
@@ -1626,7 +1627,7 @@
 399b3faf3f 1c -
 399c1d4f08 1p -
 39a6814ca9 3q -
-39d34a476c 1f -
+39d34a476c 1f A
 3a049bc0be 3q A
 3a058549f8 3m -
 3a07f1a2a0 8g -
@@ -3542,7 +3543,7 @@
 7f954d568d - -
 7fb105ac15 we -
 7fb69bd3c6 4g -
-7fba5bc3da i8 10
+7fba5bc3da c7 10
 7fbdad4332 5n -
 7fcb8af55a 2f -
 7fcf5d68c6 4 -
