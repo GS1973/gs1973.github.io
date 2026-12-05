@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:35:45Z",
+ "generated": "2026-12-05T05:36:29Z",
  "epoch": 671,
  "key": {
   "owners_third": 11,
@@ -6692,7 +6692,7 @@
     "pool": "pool1lx7hdfz430vmrwhkrdgxu8c0xclffltavmkejpqzzz4ax0lnfvd"
    },
    {
-    "name": "pool1qaxrj6n50",
+    "name": "🐈NNSP",
     "pools": 1,
     "ada": 977822,
     "pool": "pool1qaxrj6n50naglqmzj5puq5sd0awgy9wnqmykpwmcah4vzhndpve"
@@ -9277,7 +9277,7 @@
   "abstain_net_ada": -36490148
  },
  "lookup": {
-  "credentials": 1885306,
+  "credentials": 1885429,
   "shards": 256
  },
  "links": {

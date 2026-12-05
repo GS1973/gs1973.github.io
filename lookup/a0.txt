@@ -2398,7 +2398,7 @@
 522b95149d hh -
 522da6676b i2 -
 522f1fa485 1w A
-522f7e16c1 jo A
+522f7e16c1 jo 0
 523e2f0ad5 - -
 524dd3b627 53 -
 524f8f97cb 62 -
@@ -7296,7 +7296,7 @@ fb5f138975 4a -
 fb6e990f2d t0 -
 fb735cddf3 1p -
 fb7d2ec39c 1tg -
-fb7dda873e k9 -
+fb7dda873e - -
 fb801eaa7b 2k -
 fb8eb26915 - -
 fb963fc0ce - -
