@@ -799,7 +799,7 @@
 1c0332011a 2p -
 1c0b064825 2p -
 1c0cdfb42c h -
-1c0f1f254a ir -
+1c0f1f254a - -
 1c1458b237 8o -
 1c1ee63259 1h -
 1c257cd76c 2p -
@@ -3350,7 +3350,7 @@
 73b5bfd85f 3y -
 73baa1850e - -
 73ce1f105e - -
-73d4b6331a 88 -
+73d4b6331a - -
 73dc266d31 1z -
 73df8ea07f h A
 73e02f5e7a h A
@@ -5905,7 +5905,7 @@ ce271f7872 8e -
 ce352eb499 d A
 ce37ac151a 53 -
 ce42376784 2p A
-ce426eaefd f -
+ce426eaefd - -
 ce5db5de16 c1 4
 ce602d79e6 17 -
 ce6931385d i2 -

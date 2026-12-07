@@ -23,7 +23,7 @@
 009a792e14 35 -
 009b745eb9 6q A
 009d1b6605 8s -
-00b389779d p1 A
+00b389779d 2f A
 00bc0a4da9 - -
 00c839cadb - -
 00e1864b4f f -
@@ -690,6 +690,7 @@
 193c9ee1a7 5z -
 1948aa218f a1 A
 194c61adbc - -
+194f2aacac 1nm A
 195e55eb4b - -
 196495167c - -
 196b5c382b 2k -
@@ -4063,7 +4064,7 @@
 94b0bedea6 cf -
 94c3d10641 a A
 94cfc20bf7 7 A
-94de1da668 c0 A
+94de1da668 - -
 94f72f6220 - -
 94f96dd511 4d -
 94fe0b293c f -

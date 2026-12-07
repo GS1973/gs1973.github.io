@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:38:13Z",
+ "generated": "2026-12-07T05:36:21Z",
  "epoch": 672,
  "key": {
   "owners_third": 11,
@@ -9224,7 +9224,7 @@
   "abstain_net_ada": -46152143
  },
  "lookup": {
-  "credentials": 1885596,
+  "credentials": 1885706,
   "shards": 256
  },
  "links": {

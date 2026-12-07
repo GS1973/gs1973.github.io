@@ -3081,7 +3081,7 @@
 6b0088841e - -
 6b1474ef8a 7s -
 6b16db678c 4w -
-6b18f73577 2k A
+6b18f73577 - -
 6b1eaeb13a - -
 6b2070a42b 1i A
 6b22368505 1p -
@@ -5461,7 +5461,7 @@ bb6630ead2 25 -
 bb6849188e 62 10
 bb6b3bb93f 1p -
 bb71b099d1 - -
-bb9fec91a5 i8 2x
+bb9fec91a5 lp 2x
 bba2fc6621 2p -
 bba650e7af 2w -
 bba78b9f33 1a -
