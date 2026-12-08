@@ -2505,7 +2505,7 @@
 576a0ddbbf - -
 576a170468 f A
 5787d90b53 1s A
-5788ab57d0 br c
+5788ab57d0 n2 c
 5795d435dd ht A
 579b4711ae 2p -
 57a5f2830f 86 -
@@ -4717,7 +4717,7 @@ a0cd6560c4 66 -
 a0d0974ed6 29 -
 a0d12bf660 bs -
 a0f7b02bd3 2rx -
-a0fb2c01e0 2f -
+a0fb2c01e0 - -
 a0fe2783cb 17 -
 a101abccf1 1s -
 a1064b07bf - -

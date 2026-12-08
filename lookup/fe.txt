@@ -822,7 +822,7 @@
 1d5421f4af 1a -
 1d66ec6d37 7s -
 1d6a26157a 6a -
-1d6aafd15a 48 p
+1d6aafd15a - -
 1d6d32b685 3i A
 1d77c188da eg A
 1d7d2de9dc o -
@@ -6423,7 +6423,7 @@ dd32560ec0 - -
 dd3974546b 7m -
 dd3c68fa75 7w -
 dd46cac622 17 -
-dd55493c80 kw A
+dd55493c80 41 A
 dd66b8f3e2 2da -
 dd6a2d02a7 38 A
 dd6b0d25f4 ec A
