@@ -1865,7 +1865,7 @@
 420dde1499 84 -
 420eba9f2c 69 -
 4212d145e6 8w -
-421ede5db6 o A
+421ede5db6 1s A
 42238fed44 4 -
 4225feb6f4 - -
 422a18dcae - -
@@ -1971,7 +1971,7 @@
 44d8f6411c 2k -
 44e7a5a9ea o A
 44f5e900a8 18 -
-44ffc1c8db c0 A
+44ffc1c8db c0 1
 45038c80f7 17 -
 451d1b2f20 1s -
 4522454deb 4l A
@@ -4339,7 +4339,7 @@
 99bbb4eec1 1n A
 99bcb80db9 - -
 99c0835d8a - -
-99c135fe75 9j -
+99c135fe75 - -
 99c398a83a - -
 99c49269e4 - -
 99c60e37cf bb -

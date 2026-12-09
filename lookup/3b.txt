@@ -2967,7 +2967,7 @@
 6457745e2e 5e -
 64644760ff - -
 6467ad91df - -
-64834d9b6e 1s -
+64834d9b6e 1s A
 64952c2f6a 4y -
 649599f6c1 f -
 649613e179 fw -
@@ -5413,7 +5413,7 @@ bc0ace0aab 41 -
 bc2700e086 3y -
 bc3082b485 89 4
 bc34b27e0b - -
-bc37cada11 20 -
+bc37cada11 20 A
 bc46cf7b15 4d -
 bc46d3cfa2 - -
 bc4a87799d 4 -
