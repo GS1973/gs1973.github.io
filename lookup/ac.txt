@@ -1300,7 +1300,7 @@
 2bbd21750d f -
 2bc4b74274 - -
 2bcc8b41fa 10 -
-2bd1ba9c03 38 A
+2bd1ba9c03 - -
 2bd660b619 - -
 2be425382c 2k A
 2bed865757 86 -
@@ -4072,7 +4072,7 @@
 8d654a28fb 4 -
 8d7c361ae9 8x -
 8d83fc433a 1w -
-8d887e634e 56 A
+8d887e634e - -
 8daa61eeef 4a -
 8dac87b6dd o -
 8dae5b18f2 e9 -

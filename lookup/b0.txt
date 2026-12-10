@@ -2309,14 +2309,14 @@
 4efb757b68 2k -
 4f03663694 - -
 4f2d723892 - -
-4f317dc121 2y -
+4f317dc121 2y A
 4f34ba6b85 - -
 4f37c01b59 9j -
 4f3981b9f7 26 -
 4f419de05d - -
 4f4a6351da 1w -
 4f59fed17c 3n -
-4f5c01b200 - -
+4f5c01b200 1s A
 4f6185e215 p0 -
 4f86a6ee22 12 -
 4f8c556de5 4 -
@@ -4809,6 +4809,7 @@ a7ea1edc1b 3l -
 a7eb1363f5 2b 0
 a7eea32166 f -
 a7f1ee0eec - -
+a8004d345d 1s A
 a820457f37 1n A
 a8236ac42c 13c A
 a826ab50cf 62 -
