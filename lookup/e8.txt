@@ -857,7 +857,7 @@
 1da3b70faa - -
 1da47fc611 6p -
 1da656584b - -
-1dad5d06a6 8e -
+1dad5d06a6 - -
 1dc6ccd3a2 1s A
 1dd3ec9cf3 4 -
 1dd5a57321 1h A
@@ -1139,7 +1139,7 @@
 2666d6a96b 28 -
 2667d05fc6 17 -
 266a07c977 d -
-266fa04d41 g3 -
+266fa04d41 g3 A
 267a4fb3bd 2p -
 267dfc6994 99 -
 268a717e02 66 -
