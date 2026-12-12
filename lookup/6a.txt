@@ -1602,7 +1602,7 @@
 38abd130e2 - -
 38b485562f 8e -
 38b7030fa0 2k -
-38bbbfd4b1 jc 66
+38bbbfd4b1 tj 66
 38bbebceb7 - -
 38bef14660 3v -
 38c252355f 41 -
@@ -5709,7 +5709,7 @@ c8347555df 9 -
 c8440a66e5 - -
 c851dbb644 - -
 c865ee462f 1p -
-c875f9180c 9e -
+c875f9180c u A
 c87bd41478 2k -
 c87ec1f165 1p -
 c88a85d2bd ad A
