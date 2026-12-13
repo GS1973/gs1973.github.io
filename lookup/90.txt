@@ -1695,7 +1695,7 @@
 39aaf77783 en -
 39ab208fa9 el -
 39ac731e2f 2o -
-39ac75a1ee 52 2
+39ac75a1ee hn 2
 39b23cf18f 1a -
 39c55afe6a 4 -
 39d9e04c00 0 -
@@ -2307,7 +2307,7 @@
 4e9d455525 12 -
 4ea487ce8d - -
 4eab5d49be 8j 2j
-4eacf67388 e1 -
+4eacf67388 - -
 4eb2f7b0a2 4l -
 4eb5376d1f 3b -
 4ec24c639e 22 -
@@ -4846,7 +4846,7 @@ a7a036c0ef cl -
 a7a48ab85f 7s -
 a7ad60a2fd 1q -
 a7b67055cf - -
-a7cb21ba00 29u A
+a7cb21ba00 - -
 a7d25d0bf1 - -
 a7e496e50a 4 A
 a7ed358c0d h A

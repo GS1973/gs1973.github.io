@@ -1006,7 +1006,7 @@
 2320b87def 2o A
 233cbf6bd9 m0 -
 2342e469b8 y -
-2342f3ea60 at -
+2342f3ea60 at 1
 2347ffaceb 2p -
 2348c5f9d4 - -
 234e9123fc - -
@@ -1572,7 +1572,7 @@
 3687d8dff8 45 A
 3699fb37ef 7 -
 36ae071221 d A
-36b1a92487 1k 5y
+36b1a92487 1k A
 36bce14768 - -
 36bfbaba97 ap -
 36bfefbb39 2p A
@@ -2109,7 +2109,7 @@
 4a1369c455 - -
 4a17cd22d2 f -
 4a18705f13 3l -
-4a22eef9ea 6q -
+4a22eef9ea 45 -
 4a358cd168 1s -
 4a48289e3b - -
 4a4b62fa7b - -
@@ -4828,7 +4828,7 @@ a96e99bf27 41b -
 a98b8a33f1 - -
 a9901f5c99 1bn -
 a99799f94d 6h -
-a9a4949c22 3t -
+a9a4949c22 - -
 a9c8fb244b f -
 a9cf4fdc0a 7d -
 a9d402dd5a 19 A

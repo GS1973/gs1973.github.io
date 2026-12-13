@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:36:30Z",
+ "generated": "2026-12-13T05:36:59Z",
  "epoch": 673,
  "key": {
   "owners_third": 12,
@@ -12,7 +12,7 @@
   "carry_prev": 18,
   "prev_epoch": 667,
   "linked_dreps": 104,
-  "linked_share": 0.7821,
+  "linked_share": 0.782,
   "large_dreps": 10,
   "large_share": 0.3875,
   "producing": 1345,
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4630676779
+   "ada": 4631364634
   },
   {
    "label": "Always No Confidence",
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 823690147
+   "ada": 823002291
   },
   {
    "label": "Always Abstain",
@@ -1255,6 +1255,13 @@
    "why": ""
   },
   {
+   "name": "ILIJA",
+   "drep_id": "drep1ytmpyezpmhxy7u2v7mx8fsrcnzzcqrlhek5drnauazqtr8ga7tzur",
+   "ada": 687855,
+   "cls": "drep",
+   "why": ""
+  },
+  {
    "name": "AYOMI",
    "drep_id": "drep1ygnmw0mfp7g43capnsxaa55pn2s7z3cvxd6enl8anm33vrcw95wgl",
    "ada": 664274,
@@ -2173,7 +2180,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 45628,
-      "rank": 217,
+      "rank": 218,
       "cls": "spo"
      }
     ]
@@ -3109,7 +3116,7 @@
      {
       "name": "FAIR Pool #01",
       "ada": 626420,
-      "rank": 150,
+      "rank": 151,
       "cls": "spo"
      }
     ]
@@ -4177,7 +4184,7 @@
      {
       "name": "THOR",
       "ada": 421447,
-      "rank": 158,
+      "rank": 159,
       "cls": "spo"
      }
     ]
@@ -5738,7 +5745,7 @@
      {
       "name": "drep1ytrg2ruc4",
       "ada": 400826,
-      "rank": 161,
+      "rank": 162,
       "cls": "spo"
      }
     ]
@@ -6204,7 +6211,7 @@
      {
       "name": "TAVN",
       "ada": 249907,
-      "rank": 180,
+      "rank": 181,
       "cls": "spo"
      }
     ]
@@ -6236,7 +6243,7 @@
      {
       "name": "GNP1_DRep",
       "ada": 366568,
-      "rank": 164,
+      "rank": 165,
       "cls": "spo"
      }
     ]
@@ -6682,7 +6689,7 @@
      {
       "name": "ADAAT",
       "ada": 403252,
-      "rank": 160,
+      "rank": 161,
       "cls": "spo"
      }
     ]
@@ -6794,7 +6801,7 @@
      {
       "name": "SVRN | Sleeping Natives",
       "ada": 284465,
-      "rank": 175,
+      "rank": 176,
       "cls": "spo"
      }
     ]
@@ -6844,7 +6851,7 @@
      {
       "name": "drep1yfd9slgg7",
       "ada": 439843,
-      "rank": 157,
+      "rank": 158,
       "cls": "spo"
      }
     ]
@@ -7026,7 +7033,7 @@
      {
       "name": "ENVY Stake Pool",
       "ada": 160674,
-      "rank": 190,
+      "rank": 191,
       "cls": "spo"
      }
     ]
@@ -7308,7 +7315,7 @@
      {
       "name": "Jonathan Adjei",
       "ada": 400566,
-      "rank": 162,
+      "rank": 163,
       "cls": "spo"
      }
     ]
@@ -7502,7 +7509,7 @@
      {
       "name": "CZBE1",
       "ada": 50891,
-      "rank": 214,
+      "rank": 215,
       "cls": "spo"
      }
     ]
@@ -7522,7 +7529,7 @@
      {
       "name": "Blockiy",
       "ada": 59353,
-      "rank": 210,
+      "rank": 211,
       "cls": "spo"
      }
     ]
@@ -7837,7 +7844,7 @@
      {
       "name": "AdaSouls",
       "ada": 214471,
-      "rank": 185,
+      "rank": 186,
       "cls": "spo"
      }
     ]
@@ -8037,7 +8044,7 @@
      {
       "name": "Adalion",
       "ada": 123617,
-      "rank": 198,
+      "rank": 199,
       "cls": "spo"
      }
     ]
@@ -8099,7 +8106,7 @@
      {
       "name": "Breizh DRep [BZH]",
       "ada": 102761,
-      "rank": 203,
+      "rank": 204,
       "cls": "spo"
      }
     ]
@@ -8383,7 +8390,7 @@
      {
       "name": "iFly",
       "ada": 151867,
-      "rank": 192,
+      "rank": 193,
       "cls": "spo"
      }
     ]
@@ -8433,7 +8440,7 @@
      {
       "name": "CBROS Pool",
       "ada": 93716,
-      "rank": 205,
+      "rank": 206,
       "cls": "spo"
      }
     ]
@@ -8771,7 +8778,7 @@
      {
       "name": "Talos",
       "ada": 229694,
-      "rank": 182,
+      "rank": 183,
       "cls": "spo"
      }
     ]
@@ -9109,7 +9116,7 @@
   "abstain_net_ada": -49178043
  },
  "lookup": {
-  "credentials": 1886242,
+  "credentials": 1886330,
   "shards": 256
  },
  "links": {
