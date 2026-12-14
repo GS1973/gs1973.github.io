@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:36:59Z",
+ "generated": "2026-12-14T05:35:54Z",
  "epoch": 673,
  "key": {
   "owners_third": 12,
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4631364634
+   "ada": 4631465711
   },
   {
    "label": "Always No Confidence",
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 823002291
+   "ada": 822901214
   },
   {
    "label": "Always Abstain",
@@ -1692,6 +1692,13 @@
    "pools_ada": 209497
   },
   {
+   "name": "icecream",
+   "drep_id": "drep1yfrkcf6rxt584jcwyat4s96wv39yyjfen7yjmm2wch03cqg5cxcnc",
+   "ada": 101077,
+   "cls": "drep",
+   "why": ""
+  },
+  {
    "name": "HD5000",
    "drep_id": "drep1ygfw05xk3skujuym7v8w0t4se3a3n9smcfxufd5y0scl63saskmly",
    "ada": 95948,
@@ -2180,7 +2187,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 45628,
-      "rank": 218,
+      "rank": 219,
       "cls": "spo"
      }
     ]
@@ -7509,7 +7516,7 @@
      {
       "name": "CZBE1",
       "ada": 50891,
-      "rank": 215,
+      "rank": 216,
       "cls": "spo"
      }
     ]
@@ -7529,7 +7536,7 @@
      {
       "name": "Blockiy",
       "ada": 59353,
-      "rank": 211,
+      "rank": 212,
       "cls": "spo"
      }
     ]
@@ -8440,7 +8447,7 @@
      {
       "name": "CBROS Pool",
       "ada": 93716,
-      "rank": 206,
+      "rank": 207,
       "cls": "spo"
      }
     ]
@@ -9116,7 +9123,7 @@
   "abstain_net_ada": -49178043
  },
  "lookup": {
-  "credentials": 1886330,
+  "credentials": 1886441,
   "shards": 256
  },
  "links": {
