@@ -6213,7 +6213,7 @@ db92c40fd4 2w 4
 db94636397 52 -
 db9f3a16c2 78 -
 dba3e3f959 - -
-dba93714ee 8k A
+dba93714ee sc A
 dbb18c533b 5q -
 dbb211f4cc 9k -
 dbb2b52a31 c4 -
@@ -7024,7 +7024,7 @@ f89765ac7b 4y A
 f89b41a15f 5y A
 f8b47674b3 fv -
 f8b535093c 4u -
-f8b88dc5b6 gc -
+f8b88dc5b6 gc A
 f8b9b54ccc ic -
 f8c0b3f19a 12 A
 f8d4753176 41 -

@@ -3364,7 +3364,7 @@
 77191eca40 - -
 771f9e77bb - -
 772231f9b4 6x A
-77238d21d8 o -
+77238d21d8 o A
 773a6274bf 41 A
 774a8eb151 - -
 774b84f10c 0 -
@@ -5871,7 +5871,7 @@ ce4fb0230d f -
 ce57e0d9fd 7f -
 ce6bdfdefa - -
 ce6f140aae cn A
-ce7352dccd 1a -
+ce7352dccd 1a A
 ce76d07332 1z -
 ce8135a58f 16h -
 ce83b9e5a6 61 -
