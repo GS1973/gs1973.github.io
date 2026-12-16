@@ -867,7 +867,7 @@
 1d8b238f85 1f -
 1d8e1e632d 1uz -
 1d8e3a3cc1 7i -
-1d94b4bfd1 29 -
+1d94b4bfd1 29 A
 1d985563af qi -
 1d9d81ca80 4d -
 1d9e8ec24c - -
@@ -1470,7 +1470,7 @@
 31adb9d4d0 8s -
 31b5fe84a2 41 -
 31b6719114 - -
-31b8954eda 8h -
+31b8954eda 8h f
 31bb3702c8 6q -
 31cb5fac5d 2k -
 31d220a0aa dg -
@@ -3977,6 +3977,7 @@
 87ffd706c7 1a -
 88014a655d gc -
 88016d7b2f h A
+881ba76663 2f -
 8820cb1f50 b -
 8820ed9179 3b su
 8863e39350 - -
