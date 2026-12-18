@@ -5563,7 +5563,7 @@ c1df88d42f 1p -
 c1e23a48e5 35 A
 c1ea73296f 34 -
 c1f5c4ab2f b7 -
-c1f688514a 28 4
+c1f688514a - -
 c1fbddb924 - -
 c2100b62f1 2f A
 c21781fa29 5n A
@@ -6911,7 +6911,7 @@ ef97079944 r -
 ef98763e82 8c -
 efa327dcd0 6 N
 efa728c925 1h t
-efa90cb703 10x -
+efa90cb703 10x A
 efafaa8112 kt -
 efb14d8dc1 - -
 efb1ad983f 18 -

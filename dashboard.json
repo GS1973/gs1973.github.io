@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:36:32Z",
+ "generated": "2026-12-18T05:36:09Z",
  "epoch": 674,
  "key": {
   "owners_third": 11,
@@ -12,7 +12,7 @@
   "carry_prev": 18,
   "prev_epoch": 668,
   "linked_dreps": 103,
-  "linked_share": 0.7818,
+  "linked_share": 0.7817,
   "large_dreps": 10,
   "large_share": 0.386,
   "producing": 1346,
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4623507556
+   "ada": 4623838394
   },
   {
    "label": "Always No Confidence",
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 815539923
+   "ada": 815209085
   },
   {
    "label": "Always Abstain",
@@ -1425,6 +1425,13 @@
    "why": ""
   },
   {
+   "name": "",
+   "drep_id": "drep1y2eepqmxj03sky9pnqytrhyjr50p0y99wzedlka7gkjzgtgr4cv5e",
+   "ada": 330838,
+   "cls": "drep",
+   "why": ""
+  },
+  {
    "name": "Zacros",
    "drep_id": "drep1y2tp9q9vckglgkgkgcdc33jtahrstfzfj3c8ez926ysszjqp5r4ts",
    "ada": 322791,
@@ -2192,7 +2199,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 55097,
-      "rank": 212,
+      "rank": 213,
       "cls": "spo"
      }
     ]
@@ -6795,7 +6802,7 @@
      {
       "name": "SVRN | Sleeping Natives",
       "ada": 284468,
-      "rank": 177,
+      "rank": 178,
       "cls": "spo"
      }
     ]
@@ -7027,7 +7034,7 @@
      {
       "name": "ENVY Stake Pool",
       "ada": 160489,
-      "rank": 190,
+      "rank": 191,
       "cls": "spo"
      }
     ]
@@ -7505,7 +7512,7 @@
      {
       "name": "CZBE1",
       "ada": 50893,
-      "rank": 216,
+      "rank": 217,
       "cls": "spo"
      }
     ]
@@ -7531,7 +7538,7 @@
      {
       "name": "Blockiy",
       "ada": 59353,
-      "rank": 211,
+      "rank": 212,
       "cls": "spo"
      }
     ]
@@ -7906,7 +7913,7 @@
      {
       "name": "AdaSouls",
       "ada": 214475,
-      "rank": 185,
+      "rank": 186,
       "cls": "spo"
      }
     ]
@@ -8028,7 +8035,7 @@
      {
       "name": "Adalion",
       "ada": 123845,
-      "rank": 198,
+      "rank": 199,
       "cls": "spo"
      }
     ]
@@ -8096,7 +8103,7 @@
      {
       "name": "Breizh DRep [BZH]",
       "ada": 102761,
-      "rank": 203,
+      "rank": 204,
       "cls": "spo"
      }
     ]
@@ -8394,7 +8401,7 @@
      {
       "name": "iFly",
       "ada": 151884,
-      "rank": 192,
+      "rank": 193,
       "cls": "spo"
      }
     ]
@@ -8444,7 +8451,7 @@
      {
       "name": "CBROS Pool",
       "ada": 93975,
-      "rank": 206,
+      "rank": 207,
       "cls": "spo"
      }
     ]
@@ -8780,7 +8787,7 @@
      {
       "name": "Talos",
       "ada": 221577,
-      "rank": 182,
+      "rank": 183,
       "cls": "spo"
      }
     ]
@@ -9142,7 +9149,7 @@
   "abstain_net_ada": -41856820
  },
  "lookup": {
-  "credentials": 1886725,
+  "credentials": 1886818,
   "shards": 256
  },
  "links": {
