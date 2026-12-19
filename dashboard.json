@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:36:09Z",
+ "generated": "2026-12-19T05:35:55Z",
  "epoch": 674,
  "key": {
   "owners_third": 11,
@@ -17,7 +17,7 @@
   "large_share": 0.386,
   "producing": 1346,
   "no_vote_share": 0.8522,
-  "dreps_registered": 1049
+  "dreps_registered": 1048
  },
  "stake_total_ada": 21453228727,
  "stake_bands": [
@@ -1147,7 +1147,7 @@
    "pools_ada": 402957
   },
   {
-   "name": "lido",
+   "name": "lidonation",
    "drep_id": "drep1yg7s3wsvh4jmmv5fys6hrsnrkch8x6zfamgd8nhfvhz5r2ctdy57k",
    "ada": 939999,
    "cls": "spo",
@@ -7220,7 +7220,7 @@
     "pool": "pool1kks6sgxvx7p6fe3hhnne68xzwa9jg8qgy50yt3w3lrelvns7390",
     "dreps": [
      {
-      "name": "lido",
+      "name": "lidonation",
       "ada": 939999,
       "rank": 134,
       "cls": "spo"
@@ -9149,7 +9149,7 @@
   "abstain_net_ada": -41856820
  },
  "lookup": {
-  "credentials": 1886818,
+  "credentials": 1886911,
   "shards": 256
  },
  "links": {
