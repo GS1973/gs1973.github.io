@@ -1219,7 +1219,7 @@
 2c9b43f2c6 h -
 2cb0fed78b 9t A
 2cb10faa14 - -
-2cbbf38d7e 2f -
+2cbbf38d7e 2f N
 2cbc9a64d5 3m -
 2cc2bb33eb d -
 2cde925d51 - -
@@ -1588,7 +1588,7 @@
 3a2ff41082 10 -
 3a3906e646 5 -
 3a39709cb5 - -
-3a5063fc35 2p -
+3a5063fc35 2p A
 3a53b7610a 8c A
 3a5dc75939 1h -
 3a63b8e14d 17 -
@@ -5136,7 +5136,7 @@ bc390d7f44 17 -
 bc3a85e05b - -
 bc46611b9b 2t A
 bc4b7df67e 0 -
-bc55ce0f37 kf 7j
+bc55ce0f37 kf A
 bc5ff17aca - -
 bc761dd149 73 -
 bc79f9180a 12 -

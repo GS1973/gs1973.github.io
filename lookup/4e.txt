@@ -4312,7 +4312,7 @@
 9592eeef01 f A
 959cd46a13 1p -
 95b611ec4e n -
-95bb4f7cb9 2f -
+95bb4f7cb9 2f N
 95bcf2d57d 26 -
 95c6351af9 6h -
 95c887979d - -
@@ -4471,7 +4471,7 @@
 9b272618f6 n -
 9b2a23a6c8 34 -
 9b2cae16c8 n -
-9b5459ab13 g -
+9b5459ab13 g A
 9b6c1f5400 3w A
 9b72df011b y -
 9b7d33066d 70 -

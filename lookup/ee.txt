@@ -347,7 +347,7 @@
 0b733243e0 1s A
 0b797fba94 1g -
 0b81d542ed - -
-0b82f27c01 45 -
+0b82f27c01 45 1
 0b84f629a5 cl -
 0b88a9b8ae - -
 0b8cd7a14f lw A
@@ -4712,7 +4712,7 @@ a39eda65c3 41 -
 a3a2caa7b8 e9 -
 a3a5ed87d8 3n -
 a3b728f62e 4t -
-a3bdb5b0d7 4o 1v
+a3bdb5b0d7 4o j
 a3cc1091e1 f A
 a3cf7cc7af o -
 a3d43cb788 db -
