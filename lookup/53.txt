@@ -590,7 +590,7 @@
 14bcb19163 f -
 14c4cf08f7 35 -
 14c5a2ad8c oi -
-14dd5d3486 7c 4
+14dd5d3486 7c n
 14e3b2a0e9 p -
 1500a6a870 8w A
 15155547fe 6x -
@@ -906,7 +906,7 @@
 1f323d93b8 - -
 1f40ef7f6a - -
 1f42497fe1 y -
-1f4ac652ea 2f -
+1f4ac652ea - -
 1f4c432cd4 - -
 1f50b4e23e 61 -
 1f5f6a6873 - -
@@ -1567,7 +1567,7 @@
 359ddd0936 1t -
 359fc121e2 4 -
 35a4efcb9f 0 -
-35a7b30b2d kf -
+35a7b30b2d kf A
 35c129eab8 7e -
 35ce61b028 m -
 35d9fa4488 1s -
@@ -5531,7 +5531,7 @@ bc40c08a20 5 -
 bc42d38f37 f -
 bc4a2ba5f9 1s -
 bc4b8c71be - -
-bc552909aa 2w -
+bc552909aa - -
 bc6f2d02fa - -
 bc866b7740 2k -
 bc89eada34 19 -

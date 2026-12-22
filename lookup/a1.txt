@@ -6134,7 +6134,7 @@ d678bbb15d 1s -
 d68f7bc3d0 - -
 d6ade4e69d 52 -
 d6bf635be7 4 -
-d6c25d383f 8h 17
+d6c25d383f h6 17
 d6c683e3c6 9v -
 d6d2f3c072 2p -
 d6d8bf33af 3w p
@@ -6586,7 +6586,7 @@ e63eb439cf 4i -
 e642f714b4 2e -
 e64cf5ed71 d A
 e651176d71 6f -
-e6558bd13a 7p -
+e6558bd13a 7p N
 e65d838440 4 -
 e668dfbde3 1g8 -
 e670f277f7 0 A
