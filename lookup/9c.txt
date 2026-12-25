@@ -242,7 +242,7 @@
 07d473c7f0 ru -
 07d67dc0df kq A
 07dbcb1bb4 ie -
-07dd628576 9k -
+07dd628576 - -
 07e39e8071 - -
 07e4267db8 4 -
 07ee99cad1 - -
@@ -4613,7 +4613,7 @@ a16e20bb12 2p -
 a17d41ea1b - -
 a17dc74e5a r -
 a17fb0d0b4 1s -
-a18a522a05 1p A
+a18a522a05 fk 4m
 a18fe25864 0 -
 a1995da299 e0 A
 a19c703be7 - -

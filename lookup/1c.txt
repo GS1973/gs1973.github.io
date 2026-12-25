@@ -1651,7 +1651,7 @@
 39b073f3ce 1p -
 39cbcaa17c 8g -
 39d806ed24 7 -
-39dc41f8cc 5x -
+39dc41f8cc 5x A
 39dcb2c5e5 5b A
 39fc91701e 3v -
 3a048b69ee d2 -
@@ -3652,7 +3652,7 @@
 7f5c0eae29 4 -
 7f632d7a59 - -
 7f6c66850b k -
-7f70c5ea2c 8z 4
+7f70c5ea2c 8z A
 7f7a3e123c 1w A
 7f97587c44 h A
 7f9ee7b6bb 5t -
