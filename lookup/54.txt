@@ -2126,7 +2126,7 @@
 46cd8a17b3 1s A
 46d751ec1a h -
 4714a4e11c 1g 1
-47225489ad 8z A
+47225489ad 6g A
 4727fc4a87 35q -
 472b5c0193 8h A
 47300a7d05 1f A
@@ -6439,7 +6439,7 @@ d9fb16db5e 4 -
 d9fd7635d8 1s -
 da27e33247 - -
 da3d40aa85 q -
-da48c24ec7 24 -
+da48c24ec7 24 1y
 da49c175dd 60 -
 da5a88a595 cl A
 da6c9132a6 - -

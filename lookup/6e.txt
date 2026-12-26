@@ -2257,7 +2257,7 @@
 49feab11f2 - -
 4a061ef9f0 4n 60
 4a0ee2dff4 ir A
-4a1becc565 - 2j
+4a1becc565 a0 2j
 4a39839a8e q -
 4a3de5d93a 12b -
 4a44984dfb 8g 0
@@ -4359,7 +4359,7 @@
 933805b70d 1s -
 933862fdd4 - -
 933a1598c2 1s -
-93422fe25c cq -
+93422fe25c jo A
 9346bac36d 1z -
 9349a2dfae - -
 934c1ab5d2 f A
