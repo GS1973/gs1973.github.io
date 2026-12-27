@@ -5539,7 +5539,7 @@ b8d2f7ada4 4 -
 b8d3bc19a7 - -
 b8d961ade6 - -
 b8da2f5e6b 1p -
-b8e6b418c0 10k -
+b8e6b418c0 10k A
 b8eb4f412e 1m -
 b90b96382e 4 A
 b91d195fdd 24 A
@@ -5562,7 +5562,7 @@ b9dd4f07cf 3v -
 b9df9941f4 8q A
 b9e5707614 2f -
 b9f2230d5e d -
-ba050e837e bs -
+ba050e837e bs 7
 ba05bc7c52 x0 -
 ba3017f947 u -
 ba3e670b78 2f -

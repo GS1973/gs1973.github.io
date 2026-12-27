@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:37:17Z",
+ "generated": "2026-12-27T05:39:09Z",
  "epoch": 676,
  "key": {
   "owners_third": 11,
@@ -17,7 +17,7 @@
   "large_share": 0.3004,
   "producing": 1343,
   "no_vote_share": 0.8667,
-  "dreps_registered": 1045
+  "dreps_registered": 1044
  },
  "stake_total_ada": 21446490442,
  "stake_bands": [
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 802349355
+   "ada": 802349169
   },
   {
    "label": "Always Abstain",
@@ -9089,7 +9089,7 @@
   "abstain_net_ada": 966646
  },
  "lookup": {
-  "credentials": 1887501,
+  "credentials": 1887582,
   "shards": 256
  },
  "links": {

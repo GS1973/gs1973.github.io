@@ -5552,7 +5552,7 @@ bd1be4f20e 1c -
 bd2aaa5d77 hl -
 bd3ccbed39 83 -
 bd4a575c97 ak -
-bd50d1c694 10k -
+bd50d1c694 10k A
 bd59fb65b5 - -
 bd7468c797 - -
 bd7731184c 1s -
