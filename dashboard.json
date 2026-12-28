@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T05:39:09Z",
+ "generated": "2026-12-28T05:37:09Z",
  "epoch": 676,
  "key": {
   "owners_third": 11,
@@ -17,7 +17,7 @@
   "large_share": 0.3004,
   "producing": 1343,
   "no_vote_share": 0.8667,
-  "dreps_registered": 1044
+  "dreps_registered": 1043
  },
  "stake_total_ada": 21446490442,
  "stake_bands": [
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4090105710
+   "ada": 4090055391
   },
   {
    "label": "Always No Confidence",
@@ -1755,13 +1755,6 @@
    "why": ""
   },
   {
-   "name": "",
-   "drep_id": "drep1yfk37h2cduf47fwh9s3hs9yul3sm0kkh8k3ntjvayqqs4zsmfaa7s",
-   "ada": 50319,
-   "cls": "drep",
-   "why": ""
-  },
-  {
    "name": "Lourde",
    "drep_id": "drep1ygtvnwgsucstvesms2hv9vc8hw3tye5zhzldmszrxqd2rxsje5c6m",
    "ada": 49031,
@@ -2179,7 +2172,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 27187,
-      "rank": 219,
+      "rank": 218,
       "cls": "spo"
      }
     ]
@@ -7798,7 +7791,7 @@
     "pool": "pool18t0u9vf408ftjf9xdpj47gdwkeq3jz3jqyshumm7fvtfkcq7ul7"
    },
    {
-    "name": "CCASH",
+    "name": "HONEY",
     "pools": 1,
     "ada": 271942,
     "pool": "pool1h40xjqda9wmw9cff5jss3ww9npujkhlvg6xjy9l5ujsu5rqlw28"
@@ -9089,7 +9082,7 @@
   "abstain_net_ada": 966646
  },
  "lookup": {
-  "credentials": 1887582,
+  "credentials": 1887679,
   "shards": 256
  },
  "links": {

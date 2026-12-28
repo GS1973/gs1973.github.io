@@ -4101,7 +4101,7 @@
 8f1c0083a2 64 -
 8f228b6c6a 7b -
 8f29b498d6 - -
-8f306bfffa 22 4
+8f306bfffa ft A
 8f38adeede bz -
 8f47d58bdc - -
 8f4904a016 35 -
@@ -7139,7 +7139,7 @@ fc7658b28b 3l -
 fc7b73b187 l -
 fc7b9a01d2 1a -
 fc8c59a01c s8 -
-fc9eb132bf - -
+fc9eb132bf 9h A
 fcad3c92e8 4y -
 fcafee4d86 4b -
 fcb07464da 41n -
