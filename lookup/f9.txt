@@ -1694,7 +1694,7 @@
 3b79361ebc 3h -
 3b7e378603 3 0
 3b7eb3d63b 13y A
-3b8d9df3b2 eg -
+3b8d9df3b2 eg A
 3bacf92af0 - -
 3bca9a451a 8r -
 3bd02c2c63 2p -
@@ -2965,7 +2965,7 @@
 67470686dd - -
 674bc9fed8 1s -
 674cbb4b41 27 -
-674e4aca00 7f 5n
+674e4aca00 7f A
 67584741ed 7 -
 6764e785f3 4 -
 677b2a7e27 - -
