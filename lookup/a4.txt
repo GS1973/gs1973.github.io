@@ -1219,7 +1219,7 @@
 2c4f1b228c - -
 2c54afee0e pd -
 2c5ea8ba88 - -
-2c73b2f3af 1p -
+2c73b2f3af - -
 2c762bd2ac 6e -
 2c768bd7bf 12 -
 2c87fc83f3 52 A
@@ -2788,7 +2788,7 @@
 61e3e710cd ko A
 61e51c8f58 - -
 61ed932bab 7f -
-61f7c97cd8 18 -
+61f7c97cd8 - -
 620f20c07b h -
 620f4f1c92 a -
 622aee4fe5 - -

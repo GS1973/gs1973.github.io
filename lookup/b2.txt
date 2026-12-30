@@ -1845,7 +1845,7 @@
 41a1e593a2 d -
 41a2cd56cd - -
 41b5d85315 - -
-41bcb98f0d ir 4
+41bcb98f0d ir 1h
 41bfcbbf4c o A
 41d3982f24 31 -
 41d7e8c430 1a -
@@ -3277,7 +3277,7 @@
 71c66f3c05 f -
 71da5aa26b 8m -
 71de1a4909 q7 -
-71e030b8c4 or -
+71e030b8c4 or N
 71ef3eef71 1s A
 71f3494dea h -
 71fa956091 f -
@@ -4034,7 +4034,7 @@
 8cc388b070 12 -
 8cca19ac19 o -
 8ccd8e72cd - -
-8d090d9258 1f -
+8d090d9258 1f A
 8d097da841 - -
 8d1cc43a7a 70 -
 8d21165486 a2 -
