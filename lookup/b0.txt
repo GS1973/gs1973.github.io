@@ -6846,7 +6846,7 @@ ef2621f41f 2f A
 ef2d21cf49 d -
 ef2ec684be sz -
 ef334436e4 - -
-ef4219d44d 2f -
+ef4219d44d 2f A
 ef4b99847f - -
 ef4d14fe49 - -
 ef51d75a48 24g -
@@ -6924,7 +6924,7 @@ f1c6f5976f 4f -
 f1d25a957e 17 -
 f1d4ca2b2c dr -
 f1dc6b0730 4l -
-f1f5959a1b 17 -
+f1f5959a1b 17 A
 f1f7d02f8f 2g -
 f213a00c26 - -
 f21859108d 4y -
