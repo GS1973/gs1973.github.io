@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:36:48Z",
+ "generated": "2026-12-31T09:15:13Z",
  "epoch": 677,
  "key": {
   "owners_third": 11,
@@ -12,7 +12,7 @@
   "carry_prev": 18,
   "prev_epoch": 671,
   "linked_dreps": 100,
-  "linked_share": 0.7486,
+  "linked_share": 0.7479,
   "large_dreps": 8,
   "large_share": 0.3037,
   "producing": 1338,
@@ -47,7 +47,7 @@
  "vote_bar": [
   {
    "label": "active DReps",
-   "ada": 4068328717
+   "ada": 4071807438
   },
   {
    "label": "Always No Confidence",
@@ -55,7 +55,7 @@
   },
   {
    "label": "inactive DReps",
-   "ada": 835430058
+   "ada": 831951337
   },
   {
    "label": "Always Abstain",
@@ -690,6 +690,13 @@
    "why": "is linked by our Decentralization Monitor to pool CRICH, because the DRep names the pool in its metadata and the DRep carries the pool's name or ticker. Its pool has 7.9 million ADA",
    "pools": 1,
    "pools_ada": 7873365
+  },
+  {
+   "name": "LEADStakePool",
+   "drep_id": "drep1ytnvazqpsj98pu7w6vtmeddcy9pnn6y6nl0psr5ajzge52s82zz8t",
+   "ada": 3478721,
+   "cls": "drep",
+   "why": ""
   },
   {
    "name": "GAIA",
@@ -2186,7 +2193,7 @@
      {
       "name": "drep1ytjh8c0dl",
       "ada": 36937,
-      "rank": 215,
+      "rank": 216,
       "cls": "spo"
      }
     ]
@@ -2555,7 +2562,7 @@
      {
       "name": "ACL-CardanoLand",
       "ada": 918129,
-      "rank": 133,
+      "rank": 134,
       "cls": "spo"
      }
     ]
@@ -2744,7 +2751,7 @@
      {
       "name": "ADALO",
       "ada": 2206921,
-      "rank": 95,
+      "rank": 96,
       "cls": "spo"
      }
     ]
@@ -3024,7 +3031,7 @@
      {
       "name": "phillerino",
       "ada": 817949,
-      "rank": 140,
+      "rank": 141,
       "cls": "spo"
      }
     ]
@@ -3044,7 +3051,7 @@
      {
       "name": "OCTAS DRep",
       "ada": 2755751,
-      "rank": 86,
+      "rank": 87,
       "cls": "spo"
      }
     ]
@@ -3072,7 +3079,7 @@
      {
       "name": "FAIR Pool #01",
       "ada": 628393,
-      "rank": 149,
+      "rank": 150,
       "cls": "spo"
      }
     ]
@@ -3638,7 +3645,7 @@
      {
       "name": "Elite",
       "ada": 1224403,
-      "rank": 114,
+      "rank": 115,
       "cls": "spo"
      }
     ]
@@ -3777,7 +3784,7 @@
      {
       "name": "HyperlinkPool_SPO",
       "ada": 1944075,
-      "rank": 97,
+      "rank": 98,
       "cls": "spo"
      }
     ]
@@ -3833,7 +3840,7 @@
      {
       "name": "ANGEL",
       "ada": 2415956,
-      "rank": 92,
+      "rank": 93,
       "cls": "spo"
      }
     ]
@@ -4109,7 +4116,7 @@
      {
       "name": "Jason Matthys",
       "ada": 808258,
-      "rank": 141,
+      "rank": 142,
       "cls": "spo"
      }
     ]
@@ -4177,7 +4184,7 @@
      {
       "name": "THOR",
       "ada": 417756,
-      "rank": 155,
+      "rank": 156,
       "cls": "spo"
      }
     ]
@@ -5007,7 +5014,7 @@
      {
       "name": "ADA_Labo",
       "ada": 2787128,
-      "rank": 85,
+      "rank": 86,
       "cls": "spo"
      }
     ]
@@ -5051,7 +5058,7 @@
      {
       "name": "Adapolis_Stakepool",
       "ada": 2292372,
-      "rank": 94,
+      "rank": 95,
       "cls": "spo"
      }
     ]
@@ -5320,7 +5327,7 @@
      {
       "name": "Nimuë Lady of the Lake Pool",
       "ada": 1174669,
-      "rank": 116,
+      "rank": 117,
       "cls": "spo"
      }
     ]
@@ -5370,7 +5377,7 @@
      {
       "name": "No stress",
       "ada": 2503439,
-      "rank": 89,
+      "rank": 90,
       "cls": "spo"
      }
     ]
@@ -5598,7 +5605,7 @@
      {
       "name": "BKIND",
       "ada": 1840335,
-      "rank": 98,
+      "rank": 99,
       "cls": "spo"
      }
     ]
@@ -5656,7 +5663,7 @@
      {
       "name": "Daehan_kor",
       "ada": 3424187,
-      "rank": 78,
+      "rank": 79,
       "cls": "spo"
      }
     ]
@@ -5670,7 +5677,7 @@
      {
       "name": "Meria",
       "ada": 785151,
-      "rank": 142,
+      "rank": 143,
       "cls": "spo"
      }
     ]
@@ -5684,7 +5691,7 @@
      {
       "name": "drep1ytrg2ruc4",
       "ada": 401787,
-      "rank": 159,
+      "rank": 160,
       "cls": "spo"
      }
     ]
@@ -5794,7 +5801,7 @@
      {
       "name": "TOPO",
       "ada": 951789,
-      "rank": 130,
+      "rank": 131,
       "cls": "spo"
      }
     ]
@@ -5946,7 +5953,7 @@
      {
       "name": "8Ball",
       "ada": 1052367,
-      "rank": 123,
+      "rank": 124,
       "cls": "spo"
      }
     ]
@@ -6166,7 +6173,7 @@
      {
       "name": "Medusa DRep",
       "ada": 3062666,
-      "rank": 83,
+      "rank": 84,
       "cls": "spo"
      }
     ]
@@ -6186,7 +6193,7 @@
      {
       "name": "GNP1_DRep",
       "ada": 344657,
-      "rank": 167,
+      "rank": 168,
       "cls": "spo"
      }
     ]
@@ -6266,7 +6273,7 @@
      {
       "name": "SAGAN Stake Pool",
       "ada": 2875536,
-      "rank": 84,
+      "rank": 85,
       "cls": "spo"
      }
     ]
@@ -6286,7 +6293,7 @@
      {
       "name": "Erasmus",
       "ada": 1253466,
-      "rank": 112,
+      "rank": 113,
       "cls": "spo"
      }
     ]
@@ -6410,7 +6417,7 @@
      {
       "name": "Gero",
       "ada": 297531,
-      "rank": 175,
+      "rank": 176,
       "cls": "spo"
      }
     ]
@@ -6610,7 +6617,7 @@
      {
       "name": "ADAAT",
       "ada": 412719,
-      "rank": 156,
+      "rank": 157,
       "cls": "spo"
      }
     ]
@@ -6728,7 +6735,7 @@
      {
       "name": "SVRN | Sleeping Natives",
       "ada": 285125,
-      "rank": 178,
+      "rank": 179,
       "cls": "spo"
      }
     ]
@@ -6844,7 +6851,7 @@
      {
       "name": "drep1yfd9slgg7",
       "ada": 440859,
-      "rank": 154,
+      "rank": 155,
       "cls": "spo"
      }
     ]
@@ -6972,7 +6979,7 @@
      {
       "name": "ENVY Stake Pool",
       "ada": 160661,
-      "rank": 190,
+      "rank": 191,
       "cls": "spo"
      }
     ]
@@ -7058,7 +7065,7 @@
      {
       "name": "GAIA",
       "ada": 3429615,
-      "rank": 77,
+      "rank": 78,
       "cls": "spo"
      }
     ]
@@ -7136,7 +7143,7 @@
      {
       "name": "Bamboo_Drep",
       "ada": 2418404,
-      "rank": 91,
+      "rank": 92,
       "cls": "spo"
      }
     ]
@@ -7168,7 +7175,7 @@
      {
       "name": "ADAR_Chris",
       "ada": 956297,
-      "rank": 129,
+      "rank": 130,
       "cls": "spo"
      }
     ]
@@ -7194,7 +7201,7 @@
      {
       "name": "lidonation",
       "ada": 940835,
-      "rank": 131,
+      "rank": 132,
       "cls": "spo"
      }
     ]
@@ -7214,7 +7221,7 @@
      {
       "name": "Alex BKV",
       "ada": 1653325,
-      "rank": 101,
+      "rank": 102,
       "cls": "spo"
      }
     ]
@@ -7258,7 +7265,7 @@
      {
       "name": "Blockiy",
       "ada": 59731,
-      "rank": 209,
+      "rank": 210,
       "cls": "spo"
      }
     ]
@@ -7284,7 +7291,7 @@
      {
       "name": "Jonathan Adjei",
       "ada": 388539,
-      "rank": 161,
+      "rank": 162,
       "cls": "spo"
      }
     ]
@@ -7596,7 +7603,7 @@
      {
       "name": "BRIAN",
       "ada": 908399,
-      "rank": 137,
+      "rank": 138,
       "cls": "spo"
      }
     ]
@@ -7655,7 +7662,7 @@
      {
       "name": "Christopher Erckert | Dotare",
       "ada": 1105652,
-      "rank": 122,
+      "rank": 123,
       "cls": "spo"
      }
     ]
@@ -7831,7 +7838,7 @@
      {
       "name": "AdaSouls",
       "ada": 214677,
-      "rank": 184,
+      "rank": 185,
       "cls": "spo"
      }
     ]
@@ -7983,7 +7990,7 @@
      {
       "name": "Breizh DRep [BZH]",
       "ada": 102761,
-      "rank": 200,
+      "rank": 201,
       "cls": "spo"
      }
     ]
@@ -8090,7 +8097,7 @@
      {
       "name": "Liqwid DAO",
       "ada": 959132,
-      "rank": 128,
+      "rank": 129,
       "cls": "spo"
      }
     ]
@@ -8212,7 +8219,7 @@
      {
       "name": "DanShipps_HarborStakePool",
       "ada": 1347851,
-      "rank": 110,
+      "rank": 111,
       "cls": "spo"
      }
     ]
@@ -8322,7 +8329,7 @@
      {
       "name": "iFly",
       "ada": 151934,
-      "rank": 192,
+      "rank": 193,
       "cls": "spo"
      }
     ]
@@ -8354,7 +8361,7 @@
      {
       "name": "CBROS Pool",
       "ada": 93975,
-      "rank": 203,
+      "rank": 204,
       "cls": "spo"
      }
     ]
@@ -8542,7 +8549,7 @@
      {
       "name": "Captain Crypto",
       "ada": 3246303,
-      "rank": 81,
+      "rank": 82,
       "cls": "spo"
      }
     ]
@@ -8562,7 +8569,7 @@
      {
       "name": "Wolfoden",
       "ada": 915256,
-      "rank": 134,
+      "rank": 135,
       "cls": "spo"
      }
     ]
@@ -8702,7 +8709,7 @@
      {
       "name": "Talos",
       "ada": 216176,
-      "rank": 182,
+      "rank": 183,
       "cls": "spo"
      }
     ]
@@ -9058,7 +9065,7 @@
   "abstain_net_ada": -8167485
  },
  "lookup": {
-  "credentials": 1887975,
+  "credentials": 1887984,
   "shards": 256
  },
  "links": {
