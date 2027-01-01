@@ -1631,6 +1631,7 @@
 38b3790a6c 6x -
 38c3187d87 kj -
 38c473872c 38 A
+38cb1fc6e5 1s A
 38d7228978 70 -
 38de01428a - -
 38e4fd1b65 oj -
@@ -3496,6 +3497,7 @@
 7ad880039d f -
 7ae67fcb30 17 -
 7aec578e1d - -
+7af8d1704b 1s A
 7af9ed3730 - -
 7afb278e26 3c -
 7b2e5c1522 8g -
@@ -6816,7 +6818,7 @@ eb6ba4a3dd - -
 eb70f062bf 3y -
 eb9aacb035 - -
 eba15031d9 - -
-ebba05bb94 88 -
+ebba05bb94 88 N
 ebbcd223a5 - -
 ebd331db81 8d -
 ebd37a11c0 - -

@@ -5130,7 +5130,7 @@ af3a4da9f2 7x A
 af3f0368aa 1b N
 af46f7d1f1 6w -
 af49e0546b m -
-af53d1f81e 1q -
+af53d1f81e ft -
 af57d083f9 1p -
 af64af81d2 2f -
 af67927c08 2k -
@@ -5455,7 +5455,7 @@ ba2ad52d62 d -
 ba3e26e171 0 -
 ba44c9039a m8 -
 ba4d2f539e - -
-ba5936df12 7q -
+ba5936df12 el A
 ba6d951738 1w A
 ba6dcabf77 oi -
 ba6fe0f0d9 - -

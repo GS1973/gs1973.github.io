@@ -1369,7 +1369,7 @@
 2f9d410bc5 4 -
 2fad3521fd 4 -
 2faea84cce si 4q
-2fca898b33 5q -
+2fca898b33 - -
 2fcb319f79 70 -
 2fceb0e2cf - -
 2fdcb8d1ba - -
@@ -2479,7 +2479,7 @@
 57cd3bacf4 hv -
 57d2e03b45 5p -
 57d54811fc 2b 0
-57d7eda640 u6 -
+57d7eda640 u6 A
 57f5ac98b0 - -
 580830e89e 7l -
 5816e67fda 8t -
@@ -3983,7 +3983,7 @@
 8b005ba587 ec 1
 8b0a2422de 6n -
 8b257b277b 8x -
-8b287d9ead 2p -
+8b287d9ead 2p A
 8b2c2f4e4a b -
 8b2f1b9466 14d -
 8b34ae1ba8 - -
