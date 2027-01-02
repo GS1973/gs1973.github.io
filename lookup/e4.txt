@@ -404,7 +404,7 @@
 0e7a98903b z -
 0e7d65c43b 22 N
 0e875dcfcf cn -
-0e93507d9a 2w -
+0e93507d9a 2w A
 0e99590fb5 5e 1m
 0ea8460fbf o -
 0ea8d83b65 - -
@@ -6369,7 +6369,7 @@ dc3e5f82ba 1h -
 dc50bfba80 1p 4
 dc52a6c37c 1a -
 dc5c4ba255 - -
-dc5ce9d097 8t -
+dc5ce9d097 - -
 dc69691488 2k -
 dc6ac70b08 - -
 dc796e51a6 - -
